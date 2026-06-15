@@ -1,0 +1,505 @@
+Selecione todos os estudantes, ordenando pelo nome em ordem alfabética
+
+db.Estudantes.find().sort({ nome: 1 })
+{
+  _id: ObjectId('6a284d4786fbe327e0896464'),
+  nome: 'Alice Souza',
+  nota: 7,
+  curso: 'SQL',
+  dataMatricula: '10-03-2026'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896469'),
+  nome: 'Ana Beatriz',
+  nota: 9,
+  curso: 'Dev',
+  status: 'Aprovada'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896466'),
+  nome: 'Ana Paula',
+  nota: 10,
+  curso: [
+    'QA',
+    'UX',
+    'MongoDB'
+  ],
+  'obsercvação': 'Estudante solicitou revisão de prova'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646a'),
+  nome: 'Carlos Eduardo',
+  nota: 6,
+  curso: [
+    'Dev',
+    'UX'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646c'),
+  nome: 'Fernanda Silva',
+  nota: 10,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646b'),
+  nome: 'Fernando Souza',
+  nota: 9,
+  curso: 'Frontend',
+  status: 'Aprovada'
+}
+{
+  _id: ObjectId('6a284dbc86fbe327e0896471'),
+  nome: 'Guilherme Amaral',
+  nota: 8,
+  curso: 'dev'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896465'),
+  nome: 'João Pedro',
+  nota: 8,
+  curso: [
+    'Dev',
+    'SQL'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646e'),
+  nome: 'Lucas da Silva',
+  nota: 5,
+  curso: [
+    'Dev',
+    'SQL',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646f'),
+  nome: 'Luciana Andrade',
+  nota: 6,
+  curso: [
+    'UI',
+    'UX',
+    'Frontend',
+    'SQL'
+  ]
+}
+{
+  _id: ObjectId('6a2a9e5bf2d8395a9ed891d4'),
+  nome: 'Luis da Silva'
+}
+{
+  _id: ObjectId('6a2a9e75f2d8395a9ed891d6'),
+  nome: 'Luiz Gomes'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896463'),
+  nome: 'Marcos Priotto',
+  nota: 9,
+  curso: 'QA'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896467'),
+  nome: 'Maria da Silva',
+  nota: 9,
+  curso: 'SQL',
+  status: 'Aprovada'
+}
+
+  _id: ObjectId('6a284d4786fbe327e0896468'),
+  nome: 'Pedro Henrique',
+  nota: 6,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646d'),
+  nome: 'Rafael Pereira',
+  nota: 8,
+  curso: [
+    'Dev',
+    'SQL',
+    'MongoDB'
+  ]
+}
+
+Selecione todos os estudantes do curso de QA.
+
+db.Estudantes.find({ curso: "QA" })
+
+{
+  _id: ObjectId('6a284d4786fbe327e0896463'),
+  nome: 'Marcos Priotto',
+  nota: 9,
+  curso: 'QA'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896466'),
+  nome: 'Ana Paula',
+  nota: 10,
+  curso: [
+    'QA',
+    'UX',
+    'MongoDB'
+  ],
+  'obsercvação': 'Estudante solicitou revisão de prova'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896468'),
+  nome: 'Pedro Henrique',
+  nota: 6,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646c'),
+  nome: 'Fernanda Silva',
+  nota: 10,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646e'),
+  nome: 'Lucas da Silva',
+  nota: 5,
+  curso: [
+    'Dev',
+    'SQL',
+    'QA'
+  ]
+}
+
+Selecione todos os estudantes com nota maior ou igual a 7.
+
+db.Estudantes.find({
+  nota: { $gte: 7 }
+})
+
+{
+  _id: ObjectId('6a284d4786fbe327e0896463'),
+  nome: 'Marcos Priotto',
+  nota: 9,
+  curso: 'QA'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896464'),
+  nome: 'Alice Souza',
+  nota: 7,
+  curso: 'SQL',
+  dataMatricula: '10-03-2026'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896465'),
+  nome: 'João Pedro',
+  nota: 8,
+  curso: [
+    'Dev',
+    'SQL'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896466'),
+  nome: 'Ana Paula',
+  nota: 10,
+  curso: [
+    'QA',
+    'UX',
+    'MongoDB'
+  ],
+  'obsercvação': 'Estudante solicitou revisão de prova'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896467'),
+  nome: 'Maria da Silva',
+  nota: 9,
+  curso: 'SQL',
+  status: 'Aprovada'
+}
+
+  _id: ObjectId('6a284d4786fbe327e0896469'),
+  nome: 'Ana Beatriz',
+  nota: 9,
+  curso: 'Dev',
+  status: 'Aprovada'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646b'),
+  nome: 'Fernando Souza',
+  nota: 9,
+  curso: 'Frontend',
+  status: 'Aprovada'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646c'),
+  nome: 'Fernanda Silva',
+  nota: 10,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646d'),
+  nome: 'Rafael Pereira',
+  nota: 8,
+  curso: [
+    'Dev',
+    'SQL',
+    'MongoDB'
+  ]
+}
+{
+  _id: ObjectId('6a284dbc86fbe327e0896471'),
+  nome: 'Guilherme Amaral',
+  nota: 8,
+  curso: 'dev'
+}
+
+Selecione todos os estudantes que possuem a palavra “Pedro” no nome.
+
+db.Estudantes.find({
+  nome: /Pedro/i
+})
+
+{
+  _id: ObjectId('6a284d4786fbe327e0896465'),
+  nome: 'João Pedro',
+  nota: 8,
+  curso: [
+    'Dev',
+    'SQL'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896468'),
+  nome: 'Pedro Henrique',
+  nota: 6,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+
+Selecione todos os estudantes que fazem mais de um curso.
+
+db.Estudantes.find({
+  "curso.1": { $exists: true }
+})
+
+{
+  _id: ObjectId('6a284d4786fbe327e0896465'),
+  nome: 'João Pedro',
+  nota: 8,
+  curso: [
+    'Dev',
+    'SQL'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896466'),
+  nome: 'Ana Paula',
+  nota: 10,
+  curso: [
+    'QA',
+    'UX',
+    'MongoDB'
+  ],
+  'obsercvação': 'Estudante solicitou revisão de prova'
+}
+{
+  _id: ObjectId('6a284d4786fbe327e0896468'),
+  nome: 'Pedro Henrique',
+  nota: 6,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+
+  _id: ObjectId('6a284d4786fbe327e089646a'),
+  nome: 'Carlos Eduardo',
+  nota: 6,
+  curso: [
+    'Dev',
+    'UX'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646c'),
+  nome: 'Fernanda Silva',
+  nota: 10,
+  curso: [
+    'Frontend',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646d'),
+  nome: 'Rafael Pereira',
+  nota: 8,
+  curso: [
+    'Dev',
+    'SQL',
+    'MongoDB'
+  ]
+}
+
+  _id: ObjectId('6a284d4786fbe327e089646e'),
+  nome: 'Lucas da Silva',
+  nota: 5,
+  curso: [
+    'Dev',
+    'SQL',
+    'QA'
+  ]
+}
+{
+  _id: ObjectId('6a284d4786fbe327e089646f'),
+  nome: 'Luciana Andrade',
+  nota: 6,
+  curso: [
+    'UI',
+    'UX',
+    'Frontend',
+    'SQL'
+  ]
+}
+
+Selecione todos os professores com cargo igual a Professor.
+
+db.Professores.find({
+  cargo: "Professor"
+})
+
+{
+  _id: ObjectId('6a284e5986fbe327e0896474'),
+  nome: 'Bruno da Silva',
+  curso: 'QA',
+  cargo: 'Professor'
+}
+{
+  _id: ObjectId('6a284e7e86fbe327e0896475'),
+  nome: 'Mariana Souza',
+  curso: 'Frontend',
+  cargo: 'Professor'
+}
+{
+  _id: ObjectId('6a284eb386fbe327e0896477'),
+  nome: 'Patrícia Gomes',
+  curso: 'SQL',
+  cargo: 'Professor'
+}
+
+Selecione todos os professores que lecionam o curso de QA.
+
+db["Professores"].find("QA")
+
+{
+  _id: ObjectId('6a284e5986fbe327e0896474'),
+  nome: 'Bruno da Silva',
+  curso: 'QA'
+}
+
+Selecione todos os professores que lecionam mais de um curso.
+
+db.Professores.find({
+  "cursos.1": { $exists: true }
+})
+
+** NÃO TEM PROFESSORES QUE LECIONAM MAIS QUE UM CURSO
+
+Liste apenas o nome e a nota dos estudantes do curso de SQL.
+
+db.Estudantes.find(
+  { curso: "SQL" },
+  {
+    _id: 0,
+    nome: 1,
+    nota: 1
+  }
+)
+
+{
+  nome: 'Alice Souza',
+  nota: 7
+}
+{
+  nome: 'João Pedro',
+  nota: 8
+}
+{
+  nome: 'Maria da Silva',
+  nota: 9
+}
+{
+  nome: 'Rafael Pereira',
+  nota: 8
+}
+{
+  nome: 'Lucas da Silva',
+  nota: 5
+}
+{
+  nome: 'Luciana Andrade',
+  nota: 6
+}
+
+
+Conte quantos estudantes existem por curso.
+
+db.Estudantes.aggregate([
+  {
+    $unwind: "$curso"
+  },
+  {
+    $group: {
+      _id: "$curso",
+      totalEstudantes: { $sum: 1 }
+    }
+  },
+  {
+    $sort: { _id: 1 }
+  }
+])
+
+{
+  _id: 'Dev',
+  totalEstudantes: 5
+}
+{
+  _id: 'Frontend',
+  totalEstudantes: 4
+}
+{
+  _id: 'MongoDB',
+  totalEstudantes: 2
+}
+{
+  _id: 'QA',
+  totalEstudantes: 5
+}
+{
+  _id: 'SQL',
+  totalEstudantes: 6
+}
+{
+  _id: 'UI',
+  totalEstudantes: 1
+}
+{
+  _id: 'UX',
+  totalEstudantes: 3
+}
+{
+  _id: 'UX',
+  totalEstudantes: 3
+}
